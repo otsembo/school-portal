@@ -10,71 +10,77 @@
         </style>
     </head>
     <body>
+        <header>
+            <h1>My School Portal</h1>
+            <nav>
+                <a href="#courses">Courses</a>
+                <a href="#technologies">Technologies</a>
+                <a href="#register">Register</a>
+            </nav>
+        </header>
 
-        <p>
-            Welcome to my HTML school
-        </p>
+        <main>
+            <section id="intro">
+                <h2>Welcome!</h2>
+                <p>
+                    Welcome to my HTML school. This school teaches the web.
+                </p>
+            </section>
 
-        <p>
-            This school teaches the web
-        </p>
+            <section id="courses">
+                <h2>Our Courses</h2>
+                <p>Here we teach:</p>
+                <ul>
+                    <li>JavaScript</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                </ul>
+            </section>
 
-        <h1>
-            Big Heading Here
-        </h1>
+            <section id="technologies">
+                <h2>Technologies We Love</h2>
+                <p>The following are the technologies we love in order:</p>
+                <ol type="i">
+                    <li>All</li>
+                    <li>All</li>
+                    <li>All</li>
+                </ol>
+            </section>
 
-        <h2>
-            Here is a heading
-        </h2>
+            <section id="register">
+                <h2>Register Your Interest</h2>
+                <form>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="user_name">
 
-        <h3>
-            Here is a heading
-        </h3>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="user_email">
 
-        <h4>
-            Here is a heading
-        </h4>
+                    <label for="phone">Telephone:</label>
+                    <input type="tel" id="phone" name="user_phone">
 
-        <h5>
-            Here is a heading
-        </h5>
+                    <label for="course-date">Preferred Start Date:</label>
+                    <input type="date" id="course-date" name="start_date">
 
-        <h6>
-            Here is a heading
-        </h6>
+                    <p>I am interested in:</p>
+                    <input type="checkbox" id="interest-html" name="interest" value="html">
+                    <label for="interest-html">HTML</label><br>
+                    <input type="checkbox" id="interest-css" name="interest" value="css">
+                    <label for="interest-css">CSS</label><br>
 
+                    <p>Preferred contact method:</p>
+                    <input type="radio" id="contact-email" name="contact_method" value="email">
+                    <label for="contact-email">Email</label><br>
+                    <input type="radio" id="contact-phone" name="contact_method" value="phone">
+                    <label for="contact-phone">Phone</label><br>
 
-        <p>Here we teach:</p>
-        <ul>
-            <li>JavaScript</li>
-            <li>HTML</li>
-            <li>CSS</li>
-        </ul>
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
+        </main>
 
-        <p>The following are the technologies we love in order</p>
-        <ol type="i">
-            <li>All</li>
-            <li>All</li>
-            <li>All</li>
-        </ol>
-
-        <input type="text">
-        
-        <input type="tel">
-
-        <input type="email">
-
-        <input type="number">
-
-        <input type="date">
-
-        <input type="time">
-
-        <input type="checkbox">
-
-        <input type="radio">
-
-        <input type="range">
-
+        <footer>
+            <p>&copy; 2024 My School Portal. All rights reserved.</p>
+        </footer>
     </body>
 </html>
